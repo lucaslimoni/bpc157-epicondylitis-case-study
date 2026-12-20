@@ -16,3 +16,7 @@
 
 - Follow-up 2026-11-05 reports nearly no elbow pain and continuing daily 10-unit syringe routine; obtain separate numeric left/right pain scores and actual injection dates if possible, without inventing missing records.
 - 2026-10-29 hot dog caused no customary next-day symptoms as reported 2026-10-30, before third administration; actual time and other meal variables unknown. Do not attribute gastrointestinal effects to BPC-157 or a combination with retatrutide.
+
+- Follow-up 2026-12-20: confirm exact last BPC-157 application date and number of doses. The reported first date 2026-10-28 and approximate end date 2026-11-24 do not precisely support a 30-day calendar duration.
+- Record continued symptom status without assuming daily absence of pain on dates with no direct reports. Consider independent clinical reassessment of tendon function, particularly during heavy exercise.
+- Participant's inference of effectiveness and lack of maintenance requirement is **personal interpretation**, not evidence of pharmacological efficacy or a general dosing recommendation.
