@@ -1,6 +1,6 @@
 # BPC-157 and Bilateral Epicondylitis: A Longitudinal Self-Reported Case Study
 
-> **Status:** preliminary, uncontrolled self-report (N=1), version 0.5.0, last updated 2026-11-18. **Not peer reviewed. Not medical advice.** No demonstrated causality, tendon healing, or safe/effective dosing is implied.
+> **Status:** preliminary, uncontrolled self-report (N=1), version 0.6.0, last updated 2026-12-20. **Not peer reviewed. Not medical advice.** No demonstrated causality, tendon healing, or safe/effective dosing is implied.
 
 ## Research overview and discoverability
 
@@ -119,3 +119,11 @@ The participant also reports continuing **daily exposure**, described as **10 U-
 
 A participant-supplied laboratory report collected on **2026-11-11** has been abstracted into an [anonymized laboratory CSV](data/laboratory_2026-11-11.csv) with [comparative notes](data/lab_comparison_2026-09-16_2026-11-11.md). The comparator (**2026-09-16**) occurred before the first **reported** BPC-157 exposure on 2026-10-28, but after the reported start of concurrent retatrutide on 2026-09-14. Both substances, exercise, diet and other factors complicate attribution. In particular, the laboratory measurements do **not** establish reduction of systemic inflammation, successful tendon healing, BPC-157 pharmacological activity, or safety. The original identifiable PDF is not hosted publicly. Review of kidney-related and iron-related values and low vitamin D with a clinician is advisable.
 
+
+## Post-discontinuation follow-up — 2026-12-20
+
+The participant reports that the product labeled BPC-157 **has not been administered again since the end of the approximately 30-day course**, retrospectively said on 2026-11-26 to have ended **approximately 2026-11-24**. The first reported dose date remains 2026-10-28, so exact dates and the stated 30-day duration do not fully reconcile and should not be presented as a verified day-by-day dosing record. On 2026-12-20, the participant reports **no return of prior bilateral epicondylitis pain** (subjectively **0/10** on both sides), including during **very heavy resistance training**, full elbow extension, full contractions and compound/complex movements, with better perceived workout quality. This represents approximately **26 days after the estimated last administration**, not a clinician-verified symptom-free interval with daily scores. No adverse effects or new examination results were reported in this follow-up; an absence of adverse-event reporting is not proof of safety.
+
+### Participant perspective versus study inference
+
+The participant personally concludes that the product **“really works”** and that a **maintenance dose is unnecessary** based on sustained improvement without subsequent administration. Those are faithfully recorded as the **participant's beliefs**. The dataset supports only this narrower observation: **symptom relief and training tolerance were reported to persist without further BPC-157 use for approximately 26 days**. It **cannot demonstrate clinical efficacy, a general rule against maintenance dosing, chemical identity of the administered product, absence of side effects, or structural tendon healing**. Uncontrolled natural history, exercise variation, placebo/expectancy effects, concurrent exposures and lack of objective imaging/testing remain important confounders. No dose or maintenance regimen is recommended.
