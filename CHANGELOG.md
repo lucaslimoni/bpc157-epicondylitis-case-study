@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0 — 2026-12-20
+- Added post-discontinuation self-report: no repeated BPC-157 administrations since approximately 2026-11-24 and no recurrent bilateral elbow pain while doing heavy resistance exercises with full range of motion.
+- Documented participant's belief that BPC-157 worked and that no maintenance was necessary for his experience, clearly distinct from demonstrated efficacy or generalizable dosing conclusions.
+- Marked approximate 26-day post-discontinuation interval and the unresolved inconsistency between reported 30-day course and first/last dates; no daily observation log was invented.
+
+
 ## 0.5.0 — 2026-11-18
 - Added anonymized laboratory values collected 2026-11-11, including earlier comparisons printed in the clinical report.
 - Published structured laboratory CSV and interpretation notes, with original identifiable PDF excluded.
